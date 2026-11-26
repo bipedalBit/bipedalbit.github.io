@@ -22,8 +22,6 @@
       
       <tag>llama-swap</tag>
       
-      <tag>本地部署</tag>
-      
       <tag>vLLM</tag>
       
       <tag>Strata</tag>
@@ -31,6 +29,8 @@
       <tag>ComfyUI</tag>
       
       <tag>ASR</tag>
+      
+      <tag>本地部署</tag>
       
     </tags>
     
@@ -51,9 +51,9 @@
       
       <tag>llama-swap</tag>
       
-      <tag>headroom</tag>
-      
       <tag>本地部署</tag>
+      
+      <tag>headroom</tag>
       
     </tags>
     
@@ -78,7 +78,7 @@
     
     <tags>
       
-      <tag>LLM</tag>
+      <tag>llama-swap</tag>
       
       <tag>本地模型</tag>
       
@@ -94,7 +94,7 @@
       
       <tag>OpenClaw</tag>
       
-      <tag>llama-swap</tag>
+      <tag>LLM</tag>
       
       <tag>Qwopus3.6</tag>
       

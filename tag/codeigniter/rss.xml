@@ -32,6 +32,8 @@
         <category>机器学习</category>
         <category>python</category>
         <category>pybrain</category>
+        <category>c++11</category>
+        <category>多线程</category>
         <category>ubuntu</category>
         <category>debian</category>
         <category>apt-file</category>
@@ -39,8 +41,6 @@
         <category>cout</category>
         <category>scanf</category>
         <category>printf</category>
-        <category>c++11</category>
-        <category>多线程</category>
         <category>进制转换</category>
         <category>人工神经网络</category>
         <category>人机博弈</category>
@@ -51,32 +51,27 @@
         <category>位域</category>
         <category>bitset</category>
         <category>vector&amp;lt;bool&amp;gt;</category>
-        <category>网络爬虫</category>
         <category>类脑</category>
+        <category>网络爬虫</category>
         <category>codeigniter</category>
         <category>php</category>
         <category>IIS7</category>
         <category>apache</category>
         <category>模拟登录</category>
-        <category>proxy</category>
         <category>domain</category>
         <category>DNS</category>
         <category>hexo</category>
         <category>vps</category>
         <category>dropbox</category>
+        <category>proxy</category>
         <category>ffmpeg</category>
         <category>板绘</category>
         <category>sai</category>
         <category>琪露诺</category>
-        <category>mcpo</category>
-        <category>svn</category>
         <category>DNS劫持</category>
         <category>DNS污染</category>
-        <category>LLM</category>
-        <category>ollama</category>
-        <category>open-webui</category>
-        <category>oneapi</category>
-        <category>mcpserver</category>
+        <category>mcpo</category>
+        <category>svn</category>
         <category>NAS</category>
         <category>minio</category>
         <category>CDN</category>
@@ -88,6 +83,12 @@
         <category>对象存储</category>
         <category>comfyui</category>
         <category>openrouter</category>
+        <category>llama-swap</category>
+        <category>vLLM</category>
+        <category>Strata</category>
+        <category>ComfyUI</category>
+        <category>ASR</category>
+        <category>本地部署</category>
         <category>本地模型</category>
         <category>llama.cpp</category>
         <category>Nex-N2</category>
@@ -95,14 +96,13 @@
         <category>agentOS</category>
         <category>Claude Code</category>
         <category>OpenClaw</category>
-        <category>llama-swap</category>
+        <category>LLM</category>
         <category>Qwopus3.6</category>
+        <category>ollama</category>
+        <category>open-webui</category>
+        <category>oneapi</category>
+        <category>mcpserver</category>
         <category>headroom</category>
-        <category>本地部署</category>
-        <category>vLLM</category>
-        <category>Strata</category>
-        <category>ComfyUI</category>
-        <category>ASR</category>
         <item>
             <guid isPermalink="true">https://bipedalbit.net/2015/05/03/win-Linux%E4%B8%8B%E5%8E%BB%E6%8E%89codeigniter%E6%A1%86%E6%9E%B6%E7%BD%91%E7%AB%99URL%E4%B8%AD%E7%9A%84index-php/</guid>
             <title>win/Linux下去掉codeigniter框架网站URL中的index.php</title>
