@@ -29,8 +29,9 @@
 <meta property="og:description" content="自己写的网页版第一人称恐怖射击：《兰若夜行》。子夜的兰若古寺，纸人成了精，贴符开火，烧尽每更别回头。Three.js 手写渲染管线（体积雾 &#x2F; 湿石反射 &#x2F; GTAO），无任何外部依赖，整个游戏就是一个 HTML 文件——下面这个 4.4 MB 的静态资源自包含托管，无 CDN、无后端、无追踪。 ⌨🖱 键鼠游戏：WASD 移动 · 鼠标瞄准 · 左键朱砂连珠 · R 换弹 ·">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://bipedalbit.net/static/games/fps/cover.jpg">
+<meta property="og:image" content="https://bipedalbit.net/static/games/star-tide/cover.jpg">
 <meta property="article:published_time" content="2026-11-26T14:45:00.000Z">
-<meta property="article:modified_time" content="2026-11-26T15:54:20.147Z">
+<meta property="article:modified_time" content="2026-12-13T16:03:39.310Z">
 <meta property="article:author" content="Bipedal Bit">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://bipedalbit.net/static/games/fps/cover.jpg">
@@ -267,6 +268,32 @@
 // 也不会把博客的导航栏 / 站宠带进画面（游戏页里自带「返回博客」按钮）。
 (function () {
   var a = document.getElementById('arcade');
+  var prefetched = false;
+  a.addEventListener('pointerenter', function () {
+    if (prefetched) return; prefetched = true;
+    var l = document.createElement('link');
+    l.rel = 'prefetch'; l.href = a.href;
+    document.head.appendChild(l);
+  });
+})();
+</script>
+
+<p>自己写的网页版幸存者类射击：<strong>《星潮纪元》</strong>。智械危机后残余人类在星域流亡，你当年轻舰长收拢舰队，走过二十四节气星潮，杀回地球。手写 canvas 渲染、无任何外部依赖，整个游戏就是<strong>一个 HTML 文件</strong>——下面这个 1.4 MB 的静态资源自包含托管，无 CDN、无后端、无追踪。</p>
+<p style="opacity:.75;font-size:14px;">⌨ WASD 走位 · 武器自动开火 · 升级三选一 · 空格暂停 · ESC 重开。建议桌面浏览器 + Chrome/Edge。</p>
+
+<a id="arcade2" href="/static/games/star-tide/star-tide.html?v=143" style="display:block;position:relative;width:100%;max-width:960px;margin:24px auto;border-radius:10px;overflow:hidden;box-shadow:0 8px 40px rgba(0,0,0,.45);cursor:pointer;">
+  <img src="/static/games/star-tide/cover.jpg" srcset="/img/loading.gif" lazyload alt="星潮纪元" style="width:100%;display:block;">
+  <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+    <span style="background:rgba(28,74,143,.92);color:#fff;font-size:20px;letter-spacing:6px;padding:14px 44px;border-radius:8px;box-shadow:0 0 24px rgba(90,160,255,.5);">启航星潮</span>
+  </span>
+</a>
+<p style="text-align:center;opacity:.6;font-size:13px;">↑ 点击进入独立游戏页（约 1.4 MB，一次加载之后全程离线可玩 · 游戏页左下角可返回博客）</p>
+<p style="text-align:center;opacity:.45;font-size:12px;">cowork by qwen3.8-flash-next:gsq-rco-iq3_s, qwen4-35b-a3b:gsq-rco-iq3_s</p>
+
+<script>
+// 同 fps 卡片: 悬停预取、点击整页导航、不用 iframe
+(function () {
+  var a = document.getElementById('arcade2');
   var prefetched = false;
   a.addEventListener('pointerenter', function () {
     if (prefetched) return; prefetched = true;
