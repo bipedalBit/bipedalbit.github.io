@@ -30,8 +30,9 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://bipedalbit.net/static/games/fps/cover.jpg">
 <meta property="og:image" content="https://bipedalbit.net/static/games/star-tide/cover.jpg">
+<meta property="og:image" content="https://bipedalbit.net/static/games/sushi-cat-stack/cover.jpg">
 <meta property="article:published_time" content="2026-11-26T14:45:00.000Z">
-<meta property="article:modified_time" content="2026-12-13T16:03:39.310Z">
+<meta property="article:modified_time" content="2026-12-17T14:19:24.931Z">
 <meta property="article:author" content="Bipedal Bit">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://bipedalbit.net/static/games/fps/cover.jpg">
@@ -294,6 +295,32 @@
 // 同 fps 卡片: 悬停预取、点击整页导航、不用 iframe
 (function () {
   var a = document.getElementById('arcade2');
+  var prefetched = false;
+  a.addEventListener('pointerenter', function () {
+    if (prefetched) return; prefetched = true;
+    var l = document.createElement('link');
+    l.rel = 'prefetch'; l.href = a.href;
+    document.head.appendChild(l);
+  });
+})();
+</script>
+
+<p>自己写的网页版物理叠叠乐：<strong>《寿司猫叠叠乐》</strong>。复刻致敬已经玩不到的《寿司猫叠高高》——传送带源源不断送来寿司猫，点屏让当前这只落到矮桌上，能叠多高叠多高。Matter.js 物理＋手写 canvas 渲染，无任何外部依赖，整个游戏就是<strong>一个 HTML 文件</strong>——下面这个 1.9 MB 的静态资源自包含托管，无 CDN、无后端、无追踪。</p>
+<p style="opacity:.75;font-size:14px;">👆 点屏幕任意处掉下传送带上的寿司猫；掉桌扣一颗爱心，三颗掉光就收。手机、桌面浏览器都玩。</p>
+
+<a id="arcade3" href="/static/games/sushi-cat-stack/sushi-cat-stack.html?v=1" style="display:block;position:relative;width:100%;max-width:960px;margin:24px auto;border-radius:10px;overflow:hidden;box-shadow:0 8px 40px rgba(0,0,0,.45);cursor:pointer;">
+  <img src="/static/games/sushi-cat-stack/cover.jpg" srcset="/img/loading.gif" lazyload alt="寿司猫叠叠乐" style="width:100%;display:block;">
+  <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+    <span style="background:rgba(240,192,64,.95);color:#2a1c10;font-size:20px;letter-spacing:6px;padding:14px 44px;border-radius:8px;box-shadow:0 0 24px rgba(240,192,64,.5);">开始叠叠乐</span>
+  </span>
+</a>
+<p style="text-align:center;opacity:.6;font-size:13px;">↑ 点击进入独立游戏页（约 1.9 MB，一次加载之后全程离线可玩 · 游戏页左下角可返回博客）</p>
+<p style="text-align:center;opacity:.45;font-size:12px;">cowork by qwen4-35b-a3b:gsq-rco-iq3_s</p>
+
+<script>
+// 同 fps 卡片: 悬停预取、点击整页导航、不用 iframe
+(function () {
+  var a = document.getElementById('arcade3');
   var prefetched = false;
   a.addEventListener('pointerenter', function () {
     if (prefetched) return; prefetched = true;
